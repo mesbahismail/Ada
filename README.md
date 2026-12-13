@@ -10,6 +10,8 @@
 > **Enjoying this freebie?** [Support us with a donation on PayPal](https://paypal.me/mesbahlab). Your tip keeps designs free for everyone.
 <!-- /mesbah-lab-credit -->
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmesbahismail%2FAda)
+
 Ada is a dark-purple (with a lavender light mode) AI workspace template built
 100% with [shadcn/ui](https://ui.shadcn.com) and distributed as a
 [shadcn registry](https://ui.shadcn.com/docs/registry). It covers the screens an
